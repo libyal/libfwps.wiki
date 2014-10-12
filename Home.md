@@ -1,6 +1,8 @@
 libfwps is a library for Windows Property Store data types.
 
-**Note this project has an experimental status.**
+Project information:
+* Status: alpha
+* Licence: LGPLv3+
 
 For more information see:
 * [How to build from source](https://github.com/libyal/libfwps/wiki/Building)
