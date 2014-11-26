@@ -6,5 +6,6 @@ Project information:
 
 For more information see:
 * [How to build from source](https://github.com/libyal/libfwps/wiki/Building)
-* [Downloads](https://googledrive.com/host/0B3fBvzttpiiSc3VuS1J1QmtEYzA/)
+* [Downloads](https://github.com/libyal/libfwps/releases)
+* [Documentation](https://googledrive.com/host/0B3fBvzttpiiSc3VuS1J1QmtEYzA/)
 
