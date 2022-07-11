@@ -9,5 +9,5 @@ For more information see:
 
 * [How to build from source](https://github.com/libyal/libfwps/wiki/Building)
 * [Downloads](https://github.com/libyal/libfwps/releases)
-* [Documentation](https://github.com/libyal/libfwps/tree/main/documentation)
+* [Documentation](https://github.com/libyal/libfwps/tree/master/documentation)
 
